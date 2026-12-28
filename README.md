@@ -8,7 +8,7 @@ A free tabbed text and code editor for Mac.
 
 - Unsaved tabs come back after you quit
 - Syntax colours for many languages
-- Find and replace with regex, and search across open tabs or a folder
+- Full find panel: plain text, codes, regex or fuzzy, with count, mark all, replace in all tabs and folder search
 - Macros, bookmarks, column selection and split view
 - Compare two tabs side by side
 - Sort open tabs by name, size, length, type or folder
